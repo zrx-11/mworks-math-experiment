@@ -48,3 +48,7 @@
 - MWORKS.Syslab 2026b（Julia 1.10.10 内核）
 - TyImageProcessing（图像读写、imedge、imrotate、imresize、imwrite）
 - TyPlot（figure、subplot、imshow、title）
+
+---
+
+**知识库导航**：[编程题总览](../00_编程题总览.md) · [对应选择题](../../选择题整理/第13次测验_图像处理函数.md)

@@ -75,3 +75,7 @@ $env:PYTHON='C:\Users\Public\TongYuan\.julia\miniforge3\python.exe'
 - `savefig` 只认 `.syslabfig`，PNG 用同一进程里的 `pyimport("matplotlib.pyplot").savefig`；`figure()` 默认灰底，`plt.gcf().set_facecolor("white")` 后才是白底。
 - 源码注释里别用 `ᵀ`（U+1D40）这类微软雅黑缺字形的字符，渲染源码截图时会变成方框；写成 `transpose(...)`。
 - 图标题、图例、坐标轴统一用英文，避免 matplotlib 无中文字体时变方块；控制顶点标注 `P0…` 短标签不受影响。
+
+---
+
+**知识库导航**：[编程题总览](../00_编程题总览.md) · [完整答案](第十五次作业_答案.md) · [对应选择题](../../选择题整理/第15次测验_Bezier曲线.md)

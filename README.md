@@ -71,3 +71,7 @@
 - **完整冗余版**：仓库全量快照，包含根目录旧脚本、图像素材、原始说明与所有重复副本。
 
 下载见 [Releases](https://github.com/zrx-11/mworks-math-experiment/releases/latest)。
+
+## 开源许可
+
+本项目采用 [MIT License](LICENSE) 开源，Copyright (c) 2026 zrx-11。

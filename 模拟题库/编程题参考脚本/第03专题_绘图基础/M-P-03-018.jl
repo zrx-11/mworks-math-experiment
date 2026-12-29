@@ -1,0 +1,5 @@
+x = collect(range(0, 2*pi, length=200))
+plot(x, sin.(x), "b-")
+hold("on")
+plot(x, cos.(x), "r--")
+legend(["sin", "cos"])

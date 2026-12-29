@@ -1,0 +1,5 @@
+A = rand(4,3)
+println(size(A))
+println(length(A))
+println(size(A,1))
+println(size(A,2))

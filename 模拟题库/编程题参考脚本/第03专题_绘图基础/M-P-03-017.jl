@@ -1,0 +1,5 @@
+θ = collect(range(0, 2*pi, length=500))
+r = sin.(3 .* θ)
+plot(r .* cos.(θ), r .* sin.(θ), "b-")
+axis("equal")
+title("r=sin(3theta)")

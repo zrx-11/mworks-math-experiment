@@ -1,0 +1,5 @@
+u = collect(range(0, pi, length=40)); v = collect(range(0, 2*pi, length=60))
+U, V = meshgrid2(u, v)
+X = sin.(U) .* cos.(V); Y = sin.(U) .* sin.(V); Z = cos.(U)
+surf(X, Y, Z)
+title("sphere")

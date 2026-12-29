@@ -1,0 +1,7 @@
+x = collect(range(0, 2*pi, length=200))
+y = sin.(x)
+figure()
+plot(x, y, "b-")
+title("y = sin(x)")
+xlabel("x"); ylabel("y")
+grid("on")

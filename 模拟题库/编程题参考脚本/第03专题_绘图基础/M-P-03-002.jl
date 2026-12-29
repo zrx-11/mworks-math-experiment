@@ -1,0 +1,7 @@
+x = collect(range(0, 2*pi, length=200))
+figure()
+plot(x, cos.(x), "r-")
+hold("on")
+plot(x, sin.(x), "b--")
+legend(["cos(x)", "sin(x)"])
+title("cos and sin")

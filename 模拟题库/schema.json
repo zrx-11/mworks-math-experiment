@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MWORKS 数学实验模拟题库记录",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "topic_no",
+    "topic",
+    "difficulty",
+    "tags",
+    "stem",
+    "answer",
+    "doc_path",
+    "related_real",
+    "search_text"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^M-(Q|P)-[0-9]{2}-[0-9]{3}$"
+    },
+    "type": {
+      "enum": [
+        "single_choice",
+        "multiple_choice",
+        "programming"
+      ]
+    },
+    "topic_no": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15
+    },
+    "topic": {
+      "type": "string"
+    },
+    "difficulty": {
+      "enum": [
+        "基础",
+        "中等",
+        "提高"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "title": {
+      "type": "string"
+    },
+    "stem": {
+      "type": "string"
+    },
+    "options": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "text"
+        ],
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "answer": {
+      "type": "string"
+    },
+    "explanation": {
+      "type": "string"
+    },
+    "reference_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "requirements": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "expected": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source": {
+      "const": "模拟题"
+    },
+    "related_real": {
+      "type": "string"
+    },
+    "doc_path": {
+      "type": "string"
+    },
+    "search_text": {
+      "type": "string"
+    }
+  }
+}
